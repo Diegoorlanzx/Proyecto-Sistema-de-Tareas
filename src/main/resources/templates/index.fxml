@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="650.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gm.tareas.controlador.IndexControlador">
+   <children>
+      <Label layoutX="293.0" layoutY="37.0" text="Sistema de Tareas " textFill="#e73e18">
+         <font>
+            <Font size="24.0" />
+         </font></Label>
+      <TableView fx:id="tareasTabla" layoutX="282.0" layoutY="72.0" onMouseClicked="#cargarTareaFormulario" prefHeight="355.0" prefWidth="444.0">
+        <columns>
+          <TableColumn fx:id="idTareaColumna" prefWidth="70.20001220703125" text="ID" />
+          <TableColumn fx:id="nombreTareaColumna" prefWidth="153.7999725341797" text="TAREA" />
+            <TableColumn fx:id="responsableColumna" prefWidth="111.39996337890625" text="RESPOSABLE" />
+            <TableColumn fx:id="estatusColumna" prefWidth="109.39999389648438" text="ESTATUS" />
+        </columns>
+      </TableView>
+      <AnchorPane layoutX="41.0" layoutY="156.0" prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <Label layoutX="85.0" layoutY="14.0" text="Tarea" textFill="#1b348f" />
+            <Label layoutX="68.0" layoutY="83.0" text="Responsable" textFill="#1939ac" />
+            <Label layoutX="81.0" layoutY="133.0" text="Estatus" textFill="#1937a4" />
+            <TextField fx:id="nombreTareaTexto" layoutX="27.0" layoutY="32.0" />
+            <TextField fx:id="responsableTexto" layoutX="27.0" layoutY="100.0" />
+            <TextField fx:id="estatusTexto" layoutX="27.0" layoutY="161.0" />
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="41.0" layoutY="440.0" prefHeight="87.0" prefWidth="687.0">
+         <children>
+            <Button fx:id="agregarBoton" layoutX="43.0" layoutY="22.0" mnemonicParsing="false" onAction="#agregarTarea" prefHeight="35.0" prefWidth="112.0" text="Agregar" />
+
+            <Button fx:id="modificarBoton" layoutX="179.0" layoutY="22.0" mnemonicParsing="false" onAction="#modificarTarea" prefHeight="35.0" prefWidth="112.0" text="Modificar" />
+            <Button fx:id="eliminarBoton" layoutX="311.0" layoutY="22.0" mnemonicParsing="false" onAction="#eliminarTarea" prefHeight="35.0" prefWidth="120.0" text="Eliminar" />
+            <Button fx:id="limpiarBoton" layoutX="458.0" layoutY="22.0" mnemonicParsing="false" onAction="#limpiarFormulario" prefHeight="35.0" prefWidth="184.0" text="LimpiarForma" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
